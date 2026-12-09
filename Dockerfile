@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Cross-compile on the build host's native platform; no emulation needed.
-FROM --platform=$BUILDPLATFORM golang:1.27.3 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
 
 ARG TARGETOS
 ARG TARGETARCH
